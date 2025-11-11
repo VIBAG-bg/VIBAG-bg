@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I’m Victor (VIBAG)
 
-<!--
-**VIBAG-bg/VIBAG-bg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student at New Bulgarian University (NBU)  
+💼 Test Center Administrator at Prometric | IT Step Academy, Sofia  
+💻 Focused on backend development, hardware, Linux systems, and computer architecture
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Tech Stack
+- **Languages:** Python, JavaScript, Bash
+- **Tools:** Git, VS Code, Linux
+- **Interests:** Operating systems, data structures, automation, ethical AI
+
+---
+
+### 📌 Current Focus
+- Developing skills in systems programming and scripting  
+- Building clean, maintainable code with a practical mindset  
+- Exploring real-world applications of low-level computing
+
+---
+
+### 📫 Contact
+[GitHub](https://github.com/VIBAG-bg)  
+Available for collaboration on educational and technically challenging projects
